@@ -1,0 +1,15 @@
+# Large binary files
+*.pdf
+*.PDF
+
+# macOS
+.DS_Store
+__MACOSX/
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Temp images (generated, rebuildable)
+source/*/images/
